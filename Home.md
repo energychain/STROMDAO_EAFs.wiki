@@ -1,2 +1,2 @@
 ## Hinweise zur Implementierung
-* [[Authentifizierung und Autorisierung]]
+* [[Architektur:-Authentifizierung-und-Autorisierung]]
