@@ -6,5 +6,15 @@ Das STROMDAO Energy Automated Framework (EAF) verwendet moderne Authentifizierun
     
 -   **Übermittlung von Zählerständen mit JWT**: Wenn Zählerstände automatisch von Fremdsystemen übertragen werden, geschieht dies unter Verwendung von JWTs zur Authentifizierung. Das externe System sendet den JWT entweder als REST-Parameter oder als Bearer Token. STROMDAO EAF verifiziert dann die Gültigkeit der Signatur und die Übereinstimmung der im Token kodierten Zählerkennung mit der intendierten Zählerstandsübermittlung.
     
-
 Diese Sicherheitsmechanismen sind entscheidend für den Schutz des Systems vor unbefugten Zugriffen und Manipulationen und gewährleisten eine verlässliche Datenverarbeitung innerhalb des EAF. Sie versetzen Energieversorger in die Lage, ihren Kunden dynamische, ereignisvariable Stromtarife sicher und effizient anzubieten, wodurch sie den Anforderungen an moderne Energiemärkte gerecht werden.
+
+### JSON-Web-Tokens (JWTs)
+Im STROMDAO Energy Application Framework (EAF) werden JSON-Web-Tokens (JWTs) eingesetzt, die mit einem digitalen Verfahren signiert sind:
+
+-   **Signatur**: Die JWTs werden mithilfe eines privaten Schlüssels signiert, der in der Datei `/framework/runtime.privateKey.pem` hinterlegt ist. Dies stellt sicher, dass die Daten authentisch sind und nicht manipuliert wurden.
+    
+-   **Verifikation**: Die Signaturen der JWTs können mit dem entsprechenden öffentlichen Schlüssel überprüft werden, der in der Datei `/framework/runtime.publicKey.pem` vorliegt.
+    
+-   **Öffentlicher Schlüsselzugang**: Der öffentliche Schlüssel ist über eine REST API zugänglich. Über den Endpunkt `/api/access/publicKey` können externe Systeme und Dienste den öffentlichen Schlüssel abrufen und damit JWT-Signaturen validieren.
+    
+Diese Sicherheitsarchitektur ermöglicht es dem STROMDAO EAF, Transaktionen und Datenkommunikationen sicher zu gestalten. Die Verwendung von öffentlichen und privaten Schlüsseln erhöht die Vertrauenswürdigkeit der ausgetauschten Informationen und schützt vor betrügerischen Aktivitäten. Dadurch kann STROMDAO EAF eine sichere Infrastruktur für Energieversorger anbieten, die dynamische Tarife bereitstellen und die Anforderungen moderner Energiemärkte erfüllen müssen.
