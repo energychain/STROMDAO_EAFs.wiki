@@ -1,4 +1,5 @@
 ## Hinweise zur Implementierung
+* [Dynamische Stromtarife - Von der Zählerablesung bis zur Stromrechnung](Dynamische-Stromtarife-‐-Von-der-Zählerablesung-bis-zur-Stromrechnung)
 * [[Architektur:-Authentifizierung-und-Autorisierung]]
 * [[Strompreis Signal]]
 * [[Self-sovereign identities (SSI)/digital identities]]
