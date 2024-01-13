@@ -7,6 +7,7 @@
 
 ## Erweiterungen und Clients
 * [[EAF-AMR-CLIENT]] Automated Meter Reading client to allow dynamic electricity tariffs without decicated SmartMeter-Gateway (iMSys).
+* [[Nextcloud-Bridge]] 
 
 ## Services
 * [[Metering]] 
