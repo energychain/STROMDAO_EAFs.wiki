@@ -2,6 +2,8 @@
 
 Um [Jaeger Tracing](https://www.jaegertracing.io/) im STROMDAO EAF zu nutzen, folgen Sie diesen Schritten:
 
+![Service Trace des EAF](https://static.corrently.cloud/stromdao-eaf/jaeger1.png)
+
 1. **Jaeger Tracing Service starten**: Führen Sie den folgenden Docker-Befehl aus, um den Jaeger Tracing Service zu starten:
 
     ```bash
@@ -77,3 +79,6 @@ Um [Jaeger Tracing](https://www.jaegertracing.io/) im STROMDAO EAF zu nutzen, fo
    ```
 
 Indem Sie diese Änderungen vornehmen, wird das STROMDAO EAF so konfiguriert, dass es mit Jaeger für das Tracing kommunizieren kann. Nach dem Neustart des Frameworks sollten Sie in der Lage sein, über den Jaeger UI auf Port 16686 (http://localhost:16686) die Trace-Daten zu betrachten und zu analysieren, wie die verschiedenen Microservices des EAF miteinander interagieren.
+
+![Service Trace des EAF](https://static.corrently.cloud/stromdao-eaf/jaeger2.png)
+
