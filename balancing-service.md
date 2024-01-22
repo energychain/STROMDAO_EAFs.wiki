@@ -2,7 +2,7 @@
 
 ### Überblick
 
-Der `Balancing` Service des STROMDAO EAF ist ein kritischer Bestandteil im Energieabrechnungsrahmen (EAF). Er ermöglicht die genaue Nachverfolgung und Abrechnung von Energieverbrauch und -erzeugung für jedes Stromprodukt an einem Bilanzierungspunkt. Durch seine Funktionen sichert der Service die Integrität der Bilanzierung und stellt eine transparente und fälschungssichere Dokumentation zur Verfügung.
+Der `Balancing` Service des STROMDAO EAF ist ein kritischer Bestandteil im Energy Application Framework (EAF). Er ermöglicht die genaue Nachverfolgung und Abrechnung von Energieverbrauch und -erzeugung für jedes [[Stromprodukt]] an einem [[Bilanzierungspunkt]]. Durch seine Funktionen sichert der Service die Integrität der Bilanzierung und stellt eine transparente und fälschungssichere Dokumentation zur Verfügung.
 
 ### Schlüsselfunktionen
 

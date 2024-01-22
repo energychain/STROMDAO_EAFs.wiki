@@ -24,3 +24,38 @@ Die technische Implementierung des `postbalancing`-Prozesses muss folgende Anfor
 - **Automatisierung**: Der Prozess soll weitgehend automatisiert ablaufen, um Verzögerungen und manuelle Fehler zu minimieren.
 
 Zusätzliche Prozesse und Systeme können implementiert werden, um eine reibungslose Funktionalität der nachträglichen Bilanzierung zu gewährleisten und um die Genauigkeit der Energiemengenzuordnung zu einem Stromprodukt auch bei nicht-synchronen Zählerstandsübermittlungen zu garantieren.
+
+### Nachträgliche Bilanzierung und Klärfälle
+
+#### Problemstellung
+
+Ein Settlement kann zuweilen erst nachträglich für eine Messstelle erstellt werden, beispielsweise wenn der Zähler keine Daten gesendet hat. Dies kann ein Problem darstellen, wenn die Bilanz des betroffenen Stromproduktes bereits geschlossen ist.
+
+#### Geschlossene Bilanzen
+
+- **Integrität:** Eine geschlossene Bilanz sollte nicht nachträglich verändert werden, um die Verlässlichkeit und Konsistenz der Bilanzierung zu gewährleisten.
+- **Konsequenz:** Die nachträgliche Erfassung von Energiemengen würde eine geschlossene Bilanz beeinflussen und könnte Folgebuchungen nach sich ziehen, welche die Integrität des Gesamtsystems stören könnten.
+
+#### Klärungsprozess
+
+- **Klärfall:** Wird ein Settlement für ein bereits geschlossenes Stromprodukt erstellt, wird dies als Klärfall behandelt.
+- **Speicherung:** Der Klärfall wird in der Collection `postbalancing` abgelegt und muss separat bearbeitet werden.
+- **Nachtragsbilanzierung:** Die Klärung erfolgt über eine Nachtragsbilanzierung, welche die Besonderheiten des spezifischen Falls berücksichtigt.
+
+#### Zeitliche Aspekte
+
+- **Schließung der Produktbilanzen:** In der Regel werden Bilanzen für Stromprodukte binnen weniger Tage nach Ende der Abrechnungsperiode geschlossen.
+- **Bearbeitung der Nachtragsbilanzierung:** Die Bearbeitung und Aufarbeitung von Klärfällen kann zu einem deutlich späteren Zeitpunkt erfolgen, teilweise später als 90 Tage nach Bilanzabschluss.
+
+#### Umgang mit Klärfällen
+
+- **Prüfung:** Klärfälle erfordern eine sorgfältige Überprüfung durch qualifiziertes Personal.
+- **Entscheidungsprozess:** Je nach Ursache des Klärfalls und geltenden Regulatorien, können Korrekturen vorgenommen oder Ausnahmen behandelt werden.
+- **Kommunikation:** Beteiligte Marktpartner werden über die Notwendigkeit einer Nachtragsbilanzierung und den Status von Klärfällen informiert.
+
+#### Absicherung
+
+- **Regeln:** Klare Regeln und Prozeduren für die Erstellung von Klärfällen und deren Bearbeitung minimieren das Risiko von Inkonsistenzen.
+- **Systemfunktionen:** Die Funktionalitäten des STROMDAO EAF stellen sicher, dass Klärfälle korrekt abgelegt und bearbeitet werden.
+
+Die strikte Trennung von regulären Bilanzierungsprozessen und dem Umgang mit Klärfällen trägt zur Integrität und Zuverlässigkeit des Bilanzierungsframeworks bei. Klärfälle stellen eine herausfordernde, aber notwendige Komponente des Energiemanagements dar, für den Fall, dass unvorhergesehene Umstände eine nachträgliche Anpassung erforderlich machen.
