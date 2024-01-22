@@ -1,3 +1,7 @@
+---
+title: CO2 Bilanzierung im EAF
+---
+
 # STROMDAO Energy Application Framework (EAF) - Technische Dokumentation
 
 ## 1. Einführung
