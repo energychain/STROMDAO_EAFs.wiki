@@ -1,3 +1,5 @@
+## Abgrenzung von Verbrauchsdaten
+
 Innerhalb des STROMDAO Energy Application Framework (EAF) wird die Herausforderung der sekundengenauen Abrechnung von Verbrauchsdaten, die nicht exakt am Beginn oder Ende eines Strompreiszeitraums gemeldet werden, vom Clearing Service übernommen. Der Clearing Service ist für die eigentliche Abrechnung zuständig. Nach dem Erhalt einer neuen Zählerablesung führt das STROMDAO EAF automatisch ein Clearing durch. Dieses Clearing fügt dem Settlement, also der Aufteilung in die verschiedenen Tarifsegmente, die entsprechende Preisinformation hinzu. Das Settlement ist dabei immer ein Prozess, der dem eigentlichen Clearing vorausgeht.
 
 ### Umsetzung in STROMDAO EAF
