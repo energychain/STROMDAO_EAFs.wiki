@@ -12,7 +12,7 @@ Die Methode "commit" führt die folgenden Schritte aus:
     
 3.  **Digitale Signatur**: Sobald der Geldbetrag feststeht, werden alle zum Konsens gehörenden Daten des Vorgangs digital signiert. Zum Konsens gehören das Zeitfenster, die Energiemenge und die Kosten/Guthaben.
     
-4.  **Übergabe an den Debit-Service**: Der signierte Datensatz der "commit"-Methode wird zum Abschluss an die Methode "add" des Microservice "debit" [[servive-debit-add]] zur Abrechnung übergeben.
+4.  **Übergabe an den Debit-Service**: Der signierte Datensatz der "commit"-Methode wird zum Abschluss an die Methode "add" des Microservice "debit" [[service-debit-add]] zur Abrechnung übergeben.
     
 ## Aufruf der Methode
 
