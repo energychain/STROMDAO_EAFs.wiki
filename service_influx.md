@@ -3,3 +3,7 @@
 ## Actions
 
 ### writeMeasurement
+```mermaid
+graph TD
+``` 
+
