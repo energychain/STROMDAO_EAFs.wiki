@@ -2,8 +2,8 @@
 
 ## Method assets
 ### Calls:
-- [[readings_model|service_readings_model]].list()
-- [[readings_model|service_readings_model]].find()
+- [[readings_model|service_readings_model#method-list]].list()
+- [[readings_model|service_readings_model#method-find]].find()
 
 ```mermaid
 graph TD
@@ -16,10 +16,10 @@ graph TD
 **Last processed Reading of a Meter**
 Allows to retrieve last meter reading with virtual meters of tariff segments.
 ### Called by:
-- [[demometer|service_demometer]].populate24h()
+- [[demometer|service_demometer#method-populate24h]].populate24h()
 
 ### Calls:
-- [[readings_model|service_readings_model]].find()
+- [[readings_model|service_readings_model#method-find]].find()
 
 ```mermaid
 graph TD
@@ -32,24 +32,24 @@ graph TD
 **Update a meter reading**
 Stores meter reading update and runs settlement on delta to last reading value. Does auto clearing in case enabled in `runtime.settings.js`.
 ### Called by:
-- [[debit|service_debit]].closeBilling()
-- [[demometer|service_demometer]].populate24h()
+- [[debit|service_debit#method-closeBilling]].closeBilling()
+- [[demometer|service_demometer#method-populate24h]].populate24h()
 
 ### Calls:
-- [[readings_model|service_readings_model]].find()
-- [[tariff|service_tariff]].customLabels()
-- [[access|service_access]].verifySelf()
-- [[readings_model|service_readings_model]].insert()
-- [[access|service_access]].verifySelf()
-- [[settlement|service_settlement]].retrieve()
-- [[access|service_access]].createReadingJWT()
-- [[readings_model|service_readings_model]].find()
-- [[readings_model|service_readings_model]].insert()
-- [[readings_model|service_readings_model]].remove()
-- [[readings_model|service_readings_model]].insert()
-- [[readings_model|service_readings_model]].update()
-- [[clearing|service_clearing]].commit()
-- [[readings_model|service_readings_model]].update()
+- [[readings_model|service_readings_model#method-find]].find()
+- [[tariff|service_tariff#method-customLabels]].customLabels()
+- [[access|service_access#method-verifySelf]].verifySelf()
+- [[readings_model|service_readings_model#method-insert]].insert()
+- [[access|service_access#method-verifySelf]].verifySelf()
+- [[settlement|service_settlement#method-retrieve]].retrieve()
+- [[access|service_access#method-createReadingJWT]].createReadingJWT()
+- [[readings_model|service_readings_model#method-find]].find()
+- [[readings_model|service_readings_model#method-insert]].insert()
+- [[readings_model|service_readings_model#method-remove]].remove()
+- [[readings_model|service_readings_model#method-insert]].insert()
+- [[readings_model|service_readings_model#method-update]].update()
+- [[clearing|service_clearing#method-commit]].commit()
+- [[readings_model|service_readings_model#method-update]].update()
 
 ```mermaid
 graph TD

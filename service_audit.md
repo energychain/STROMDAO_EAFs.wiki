@@ -2,12 +2,12 @@
 
 ## Method requestApproval
 ### Called by:
-- [[balancing|service_balancing]].seal()
+- [[balancing|service_balancing#method-seal]].seal()
 
 ### Calls:
-- [[auditrule_model|service_auditrule_model]].find()
-- [[access|service_access]].randomString()
-- [[audit_model|service_audit_model]].insert()
+- [[auditrule_model|service_auditrule_model#method-find]].find()
+- [[access|service_access#method-randomString]].randomString()
+- [[audit_model|service_audit_model#method-insert]].insert()
 
 ```mermaid
 graph TD

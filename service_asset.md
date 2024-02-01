@@ -4,9 +4,9 @@
 **Update/Insert a profile fields.**
 Sets or updates a profile fields.
 ### Called by:
-- [[access|service_access]].updateAssetMeta()
-- [[balancing|service_balancing]].addSettlement()
-- [[nextcloud|service_nextcloud]].createAssetShare()
+- [[access|service_access#method-updateAssetMeta]].updateAssetMeta()
+- [[balancing|service_balancing#method-addSettlement]].addSettlement()
+- [[nextcloud|service_nextcloud#method-createAssetShare]].createAssetShare()
 
 ```mermaid
 graph TD
@@ -19,13 +19,13 @@ graph TD
 ## Method get
 **Get full profile of given assetId.**
 ### Called by:
-- [[access|service_access]].sharedFolder()
-- [[access|service_access]].getAssetMeta()
-- [[balancing|service_balancing]].getUpstream()
-- [[balancing|service_balancing]].addSettlement()
-- [[clearing|service_clearing]].retrieve()
-- [[debit|service_debit]].open()
-- [[nextcloud|service_nextcloud]].createAssetShare()
+- [[access|service_access#method-sharedFolder]].sharedFolder()
+- [[access|service_access#method-getAssetMeta]].getAssetMeta()
+- [[balancing|service_balancing#method-getUpstream]].getUpstream()
+- [[balancing|service_balancing#method-addSettlement]].addSettlement()
+- [[clearing|service_clearing#method-retrieve]].retrieve()
+- [[debit|service_debit#method-open]].open()
+- [[nextcloud|service_nextcloud#method-createAssetShare]].createAssetShare()
 
 ```mermaid
 graph TD
@@ -42,7 +42,7 @@ graph TD
 ## Method query
 **Native MongoDB find.**
 ### Called by:
-- [[balancing|service_balancing]].peers()
+- [[balancing|service_balancing#method-peers]].peers()
 
 ```mermaid
 graph TD

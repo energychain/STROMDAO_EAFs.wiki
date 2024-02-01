@@ -2,7 +2,7 @@
 
 ## Method get
 ### Calls:
-- [[meritorder_model|service_meritorder_model]].find()
+- [[meritorder_model|service_meritorder_model#method-find]].find()
 
 ```mermaid
 graph TD
@@ -12,12 +12,12 @@ graph TD
 
 ## Method set
 ### Called by:
-- [[contract|service_contract]].add()
+- [[contract|service_contract#method-add]].add()
 
 ### Calls:
-- [[meritorder_model|service_meritorder_model]].find()
-- [[meritorder_model|service_meritorder_model]].insert()
-- [[meritorder_model|service_meritorder_model]].update()
+- [[meritorder_model|service_meritorder_model#method-find]].find()
+- [[meritorder_model|service_meritorder_model#method-insert]].insert()
+- [[meritorder_model|service_meritorder_model#method-update]].update()
 
 ```mermaid
 graph TD
@@ -30,13 +30,13 @@ graph TD
 
 ## Method probeBalance
 ### Called by:
-- [[balancing|service_balancing]].unsealedBalance()
+- [[balancing|service_balancing#method-unsealedBalance]].unsealedBalance()
 
 ### Calls:
-- [[meritorder_model|service_meritorder_model]].find()
-- [[balancing|service_balancing]].isSealed()
-- [[balancing|service_balancing]].isSealed()
-- [[balancing|service_balancing]].isSealed()
+- [[meritorder_model|service_meritorder_model#method-find]].find()
+- [[balancing|service_balancing#method-isSealed]].isSealed()
+- [[balancing|service_balancing#method-isSealed]].isSealed()
+- [[balancing|service_balancing#method-isSealed]].isSealed()
 
 ```mermaid
 graph TD
@@ -50,12 +50,12 @@ graph TD
 
 ## Method process
 ### Called by:
-- [[balancing|service_balancing]].seal()
+- [[balancing|service_balancing#method-seal]].seal()
 
 ### Calls:
-- [[meritorder_model|service_meritorder_model]].find()
-- [[contract|service_contract]].process()
-- [[balance_settlements_active_model|service_balance_settlements_active_model]].insert()
+- [[meritorder_model|service_meritorder_model#method-find]].find()
+- [[contract|service_contract#method-process]].process()
+- [[balance_settlements_active_model|service_balance_settlements_active_model#method-insert]].insert()
 
 ```mermaid
 graph TD

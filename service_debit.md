@@ -2,8 +2,8 @@
 
 ## Method assets
 ### Calls:
-- [[debit_model|service_debit_model]].list()
-- [[debit_model|service_debit_model]].find()
+- [[debit_model|service_debit_model#method-list]].list()
+- [[debit_model|service_debit_model#method-find]].find()
 
 ```mermaid
 graph TD
@@ -15,9 +15,9 @@ graph TD
 ## Method open
 **Outstanding (open) debits of given meter**
 ### Calls:
-- [[asset|service_asset]].get()
-- [[debit_model|service_debit_model]].find()
-- [[debit_model|service_debit_model]].find()
+- [[asset|service_asset#method-get]].get()
+- [[debit_model|service_debit_model#method-find]].find()
+- [[debit_model|service_debit_model#method-find]].find()
 
 ```mermaid
 graph TD
@@ -29,7 +29,7 @@ graph TD
 
 ## Method delayed
 ### Calls:
-- [[debit_model|service_debit_model]].find()
+- [[debit_model|service_debit_model#method-find]].find()
 
 ```mermaid
 graph TD
@@ -41,12 +41,12 @@ graph TD
 **Add line item to debit account**
 Add a position to the next invoice of a client identified by meterId.
 ### Called by:
-- [[clearing|service_clearing]].commit()
+- [[clearing|service_clearing#method-commit]].commit()
 
 ### Calls:
-- [[debit_model|service_debit_model]].find()
-- [[debit_model|service_debit_model]].insert()
-- [[debit_model|service_debit_model]].update()
+- [[debit_model|service_debit_model#method-find]].find()
+- [[debit_model|service_debit_model#method-insert]].insert()
+- [[debit_model|service_debit_model#method-update]].update()
 
 ```mermaid
 graph TD
@@ -59,17 +59,17 @@ graph TD
 
 ## Method closeBilling
 ### Called by:
-- [[clearing|service_clearing]].commit()
+- [[clearing|service_clearing#method-commit]].commit()
 
 ### Calls:
-- [[debit_model|service_debit_model]].find()
-- [[metering|service_metering]].updateReading()
-- [[metering|service_metering]].updateReading()
-- [[clearing|service_clearing]].find()
-- [[debit_model|service_debit_model]].remove()
-- [[clearing|service_clearing]].commit()
-- [[access|service_access]].createInvoiceJWT()
-- [[invoice_model|service_invoice_model]].insert()
+- [[debit_model|service_debit_model#method-find]].find()
+- [[metering|service_metering#method-updateReading]].updateReading()
+- [[metering|service_metering#method-updateReading]].updateReading()
+- [[clearing|service_clearing#method-find]].find()
+- [[debit_model|service_debit_model#method-remove]].remove()
+- [[clearing|service_clearing#method-commit]].commit()
+- [[access|service_access#method-createInvoiceJWT]].createInvoiceJWT()
+- [[invoice_model|service_invoice_model#method-insert]].insert()
 
 ```mermaid
 graph TD

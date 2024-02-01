@@ -2,7 +2,7 @@
 
 ## Method assets
 ### Calls:
-- [[clearings_model|service_clearings_model]].find()
+- [[clearings_model|service_clearings_model#method-find]].find()
 
 ```mermaid
 graph TD
@@ -12,14 +12,14 @@ graph TD
 
 ## Method retrieve
 ### Called by:
-- [[clearing|service_clearing]].retrieve()
-- [[statistics|service_statistics]].overview()
+- [[clearing|service_clearing#method-retrieve]].retrieve()
+- [[statistics|service_statistics#method-overview]].overview()
 
 ### Calls:
-- [[clearings_model|service_clearings_model]].find()
-- [[tariff|service_tariff]].customLabels()
-- [[asset|service_asset]].get()
-- [[clearing|service_clearing]].retrieve()
+- [[clearings_model|service_clearings_model#method-find]].find()
+- [[tariff|service_tariff#method-customLabels]].customLabels()
+- [[asset|service_asset#method-get]].get()
+- [[clearing|service_clearing#method-retrieve]].retrieve()
 
 ```mermaid
 graph TD
@@ -34,18 +34,18 @@ graph TD
 
 ## Method commit
 ### Called by:
-- [[debit|service_debit]].closeBilling()
-- [[metering|service_metering]].updateReading()
+- [[debit|service_debit#method-closeBilling]].closeBilling()
+- [[metering|service_metering#method-updateReading]].updateReading()
 
 ### Calls:
-- [[clearings_model|service_clearings_model]].find()
-- [[access|service_access]].createClearingJWT()
-- [[clearings_model|service_clearings_model]].insert()
-- [[tariff|service_tariff]].getPrices()
-- [[access|service_access]].createClearingJWT()
-- [[clearings_model|service_clearings_model]].insert()
-- [[debit|service_debit]].add()
-- [[debit|service_debit]].closeBilling()
+- [[clearings_model|service_clearings_model#method-find]].find()
+- [[access|service_access#method-createClearingJWT]].createClearingJWT()
+- [[clearings_model|service_clearings_model#method-insert]].insert()
+- [[tariff|service_tariff#method-getPrices]].getPrices()
+- [[access|service_access#method-createClearingJWT]].createClearingJWT()
+- [[clearings_model|service_clearings_model#method-insert]].insert()
+- [[debit|service_debit#method-add]].add()
+- [[debit|service_debit#method-closeBilling]].closeBilling()
 
 ```mermaid
 graph TD

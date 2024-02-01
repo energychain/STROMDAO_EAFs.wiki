@@ -2,7 +2,7 @@
 
 ## Method assets
 ### Calls:
-- [[clearings_model|service_clearings_model]].find()
+- [[clearings_model|service_clearings_model#method-find]].find()
 
 ```mermaid
 graph TD

@@ -17,9 +17,9 @@ graph TD
 ## Method refresh
 **Allows to refresh JWT of a metering token (extend time to expiration)**
 ### Calls:
-- [[access|service_access]].verifySelf()
-- [[access|service_access]].createConcentratorJWT()
-- [[access|service_access]].createMeterJWT()
+- [[access|service_access#method-verifySelf]].verifySelf()
+- [[access|service_access#method-createConcentratorJWT]].createConcentratorJWT()
+- [[access|service_access#method-createMeterJWT]].createMeterJWT()
 
 ```mermaid
 graph TD
@@ -32,11 +32,11 @@ graph TD
 ## Method createMeterActivationCode
 **Creates pre shared activation code for given meter**
 ### Calls:
-- [[clientactivation|service_clientactivation]].find()
-- [[clientactivation|service_clientactivation]].remove()
-- [[access|service_access]].randomString()
-- [[clientactivation|service_clientactivation]].insert()
-- [[access|service_access]].createMeterJWT()
+- [[clientactivation|service_clientactivation#method-find]].find()
+- [[clientactivation|service_clientactivation#method-remove]].remove()
+- [[access|service_access#method-randomString]].randomString()
+- [[clientactivation|service_clientactivation#method-insert]].insert()
+- [[access|service_access#method-createMeterJWT]].createMeterJWT()
 
 ```mermaid
 graph TD
@@ -51,9 +51,9 @@ graph TD
 ## Method createMeterJWT
 **Create Token to authorize external reading updates of meter**
 ### Called by:
-- [[access|service_access]].refresh()
-- [[access|service_access]].createMeterActivationCode()
-- [[access|service_access]].activation()
+- [[access|service_access#method-refresh]].refresh()
+- [[access|service_access#method-createMeterActivationCode]].createMeterActivationCode()
+- [[access|service_access#method-activation]].activation()
 
 ```mermaid
 graph TD
@@ -73,7 +73,7 @@ graph TD
 ## Method createReadingJWT
 **Create Token to verify reading updates of this instance.**
 ### Called by:
-- [[metering|service_metering]].updateReading()
+- [[metering|service_metering#method-updateReading]].updateReading()
 
 ```mermaid
 graph TD
@@ -84,7 +84,7 @@ graph TD
 ## Method createConcentratorJWT
 **Create wildcard Token to authorize external reading updates of meter**
 ### Called by:
-- [[access|service_access]].refresh()
+- [[access|service_access#method-refresh]].refresh()
 
 ```mermaid
 graph TD
@@ -95,11 +95,11 @@ graph TD
 ## Method randomString
 **Creates a random String of given length.**
 ### Called by:
-- [[access|service_access]].createMeterActivationCode()
-- [[access|service_access]].activation()
-- [[audit|service_audit]].requestApproval()
-- [[contract|service_contract]].add()
-- [[nextcloud|service_nextcloud]].createAssetShare()
+- [[access|service_access#method-createMeterActivationCode]].createMeterActivationCode()
+- [[access|service_access#method-activation]].activation()
+- [[audit|service_audit#method-requestApproval]].requestApproval()
+- [[contract|service_contract#method-add]].add()
+- [[nextcloud|service_nextcloud#method-createAssetShare]].createAssetShare()
 
 ```mermaid
 graph TD
@@ -114,11 +114,11 @@ graph TD
 ## Method activation
 **Provides update token for automated meter readings.**
 ### Calls:
-- [[clientactivation|service_clientactivation]].find()
-- [[clientactivation|service_clientactivation]].remove()
-- [[access|service_access]].randomString()
-- [[clientactivation|service_clientactivation]].insert()
-- [[access|service_access]].createMeterJWT()
+- [[clientactivation|service_clientactivation#method-find]].find()
+- [[clientactivation|service_clientactivation#method-remove]].remove()
+- [[access|service_access#method-randomString]].randomString()
+- [[clientactivation|service_clientactivation#method-insert]].insert()
+- [[access|service_access#method-createMeterJWT]].createMeterJWT()
 
 ```mermaid
 graph TD
@@ -133,7 +133,7 @@ graph TD
 ## Method createTariffJWT
 **Create Token to verify tariff labels of this instance.**
 ### Called by:
-- [[tariff|service_tariff]].prices()
+- [[tariff|service_tariff#method-prices]].prices()
 
 ```mermaid
 graph TD
@@ -144,7 +144,7 @@ graph TD
 ## Method createClearingJWT
 **Create Token to verify clearings of this instance.**
 ### Called by:
-- [[clearing|service_clearing]].commit()
+- [[clearing|service_clearing#method-commit]].commit()
 
 ```mermaid
 graph TD
@@ -155,7 +155,7 @@ graph TD
 ## Method createInvoiceJWT
 **Create Token to verify invoices of this instance.**
 ### Called by:
-- [[debit|service_debit]].closeBilling()
+- [[debit|service_debit#method-closeBilling]].closeBilling()
 
 ```mermaid
 graph TD
@@ -166,8 +166,8 @@ graph TD
 ## Method verifySelf
 **Verify signing token is this instance.**
 ### Called by:
-- [[access|service_access]].refresh()
-- [[metering|service_metering]].updateReading()
+- [[access|service_access#method-refresh]].refresh()
+- [[metering|service_metering#method-updateReading]].updateReading()
 
 ```mermaid
 graph TD
@@ -180,7 +180,7 @@ graph TD
 **Update client specific asset meta data.**
 Use dot notation for nested fields (sub documents)
 ### Calls:
-- [[asset|service_asset]].upsert()
+- [[asset|service_asset#method-upsert]].upsert()
 
 ```mermaid
 graph TD
@@ -190,8 +190,8 @@ graph TD
 
 ## Method sharedFolder
 ### Calls:
-- [[nextcloud|service_nextcloud]].createAssetShare()
-- [[asset|service_asset]].get()
+- [[nextcloud|service_nextcloud#method-createAssetShare]].createAssetShare()
+- [[asset|service_asset#method-get]].get()
 
 ```mermaid
 graph TD
@@ -203,9 +203,9 @@ graph TD
 ## Method getAssetMeta
 **Retrieve Metadata of client specific asset.**
 ### Calls:
-- [[asset|service_asset]].get()
-- [[asset|service_asset]].get()
-- [[asset|service_asset]].get()
+- [[asset|service_asset#method-get]].get()
+- [[asset|service_asset#method-get]].get()
+- [[asset|service_asset#method-get]].get()
 
 ```mermaid
 graph TD

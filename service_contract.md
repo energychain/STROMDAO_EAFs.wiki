@@ -2,11 +2,11 @@
 
 ## Method process
 ### Called by:
-- [[meritorder|service_meritorder]].process()
+- [[meritorder|service_meritorder#method-process]].process()
 
 ### Calls:
-- [[contract_model|service_contract_model]].find()
-- [[contract_model|service_contract_model]].update()
+- [[contract_model|service_contract_model#method-find]].find()
+- [[contract_model|service_contract_model#method-update]].update()
 
 ```mermaid
 graph TD
@@ -18,9 +18,9 @@ graph TD
 
 ## Method add
 ### Calls:
-- [[access|service_access]].randomString()
-- [[contract_model|service_contract_model]].insert()
-- [[meritorder|service_meritorder]].set()
+- [[access|service_access#method-randomString]].randomString()
+- [[contract_model|service_contract_model#method-insert]].insert()
+- [[meritorder|service_meritorder#method-set]].set()
 
 ```mermaid
 graph TD

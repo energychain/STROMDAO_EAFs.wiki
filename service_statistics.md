@@ -2,9 +2,9 @@
 
 ## Method overview
 ### Calls:
-- [[debit_model|service_debit_model]].find()
-- [[debit_model|service_debit_model]].find()
-- [[clearing|service_clearing]].retrieve()
+- [[debit_model|service_debit_model#method-find]].find()
+- [[debit_model|service_debit_model#method-find]].find()
+- [[clearing|service_clearing#method-retrieve]].retrieve()
 
 ```mermaid
 graph TD

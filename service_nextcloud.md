@@ -2,12 +2,12 @@
 
 ## Method createAssetShare
 ### Called by:
-- [[access|service_access]].sharedFolder()
+- [[access|service_access#method-sharedFolder]].sharedFolder()
 
 ### Calls:
-- [[asset|service_asset]].get()
-- [[access|service_access]].randomString()
-- [[asset|service_asset]].upsert()
+- [[asset|service_asset#method-get]].get()
+- [[access|service_access#method-randomString]].randomString()
+- [[asset|service_asset#method-upsert]].upsert()
 
 ```mermaid
 graph TD

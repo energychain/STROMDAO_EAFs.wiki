@@ -2,7 +2,7 @@
 
 ## Method assets
 ### Calls:
-- [[loadprofile_model|service_loadprofile_model]].find()
+- [[loadprofile_model|service_loadprofile_model#method-find]].find()
 
 ```mermaid
 graph TD
@@ -12,13 +12,13 @@ graph TD
 
 ## Method addSettlement
 ### Called by:
-- [[settlement|service_settlement]].retrieve()
+- [[settlement|service_settlement#method-retrieve]].retrieve()
 
 ### Calls:
-- [[loadprofile_model|service_loadprofile_model]].find()
-- [[loadprofile_model|service_loadprofile_model]].update()
-- [[loadprofile_model|service_loadprofile_model]].insert()
-- [[balancing|service_balancing]].addSettlement()
+- [[loadprofile_model|service_loadprofile_model#method-find]].find()
+- [[loadprofile_model|service_loadprofile_model#method-update]].update()
+- [[loadprofile_model|service_loadprofile_model#method-insert]].insert()
+- [[balancing|service_balancing#method-addSettlement]].addSettlement()
 
 ```mermaid
 graph TD
@@ -34,10 +34,10 @@ graph TD
 **Statistical Load Profile of all or specific meter for a timeframe.**
 Returns array of epochs with its consumption and total consumption in timeframe of given meterId or all if no meterId is given.
 ### Called by:
-- [[prediction|service_prediction]].x_epochs()
+- [[prediction|service_prediction#method-x_epochs]].x_epochs()
 
 ### Calls:
-- [[loadprofile_model|service_loadprofile_model]].find()
+- [[loadprofile_model|service_loadprofile_model#method-find]].find()
 
 ```mermaid
 graph TD

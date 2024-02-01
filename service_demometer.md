@@ -2,8 +2,8 @@
 
 ## Method populate24h
 ### Calls:
-- [[metering|service_metering]].lastReading()
-- [[metering|service_metering]].updateReading()
+- [[metering|service_metering#method-lastReading]].lastReading()
+- [[metering|service_metering#method-updateReading]].updateReading()
 
 ```mermaid
 graph TD
