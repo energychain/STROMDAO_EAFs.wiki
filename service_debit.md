@@ -1,9 +1,7 @@
-# debit
+# Service: debit
 
-## Actions
-
-### assets
-#### Calls:
+## Method assets
+### Calls:
 - [[debit_model|service_debit_model]].list()
 - [[debit_model|service_debit_model]].find()
 
@@ -14,9 +12,9 @@ graph TD
 ``` 
 
 
-### open
+## Method open
 **Outstanding (open) debits of given meter**
-#### Calls:
+### Calls:
 - [[asset|service_asset]].get()
 - [[debit_model|service_debit_model]].find()
 - [[debit_model|service_debit_model]].find()
@@ -29,8 +27,8 @@ graph TD
 ``` 
 
 
-### delayed
-#### Calls:
+## Method delayed
+### Calls:
 - [[debit_model|service_debit_model]].find()
 
 ```mermaid
@@ -39,13 +37,13 @@ graph TD
 ``` 
 
 
-### add
+## Method add
 **Add line item to debit account**
 Add a position to the next invoice of a client identified by meterId.
-#### Called by:
+### Called by:
 - [[clearing|service_clearing]].commit()
 
-#### Calls:
+### Calls:
 - [[debit_model|service_debit_model]].find()
 - [[debit_model|service_debit_model]].insert()
 - [[debit_model|service_debit_model]].update()
@@ -59,11 +57,11 @@ graph TD
 ``` 
 
 
-### closeBilling
-#### Called by:
+## Method closeBilling
+### Called by:
 - [[clearing|service_clearing]].commit()
 
-#### Calls:
+### Calls:
 - [[debit_model|service_debit_model]].find()
 - [[metering|service_metering]].updateReading()
 - [[metering|service_metering]].updateReading()

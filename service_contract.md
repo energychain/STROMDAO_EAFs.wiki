@@ -1,12 +1,10 @@
-# contract
+# Service: contract
 
-## Actions
-
-### process
-#### Called by:
+## Method process
+### Called by:
 - [[meritorder|service_meritorder]].process()
 
-#### Calls:
+### Calls:
 - [[contract_model|service_contract_model]].find()
 - [[contract_model|service_contract_model]].update()
 
@@ -18,8 +16,8 @@ graph TD
 ``` 
 
 
-### add
-#### Calls:
+## Method add
+### Calls:
 - [[access|service_access]].randomString()
 - [[contract_model|service_contract_model]].insert()
 - [[meritorder|service_meritorder]].set()

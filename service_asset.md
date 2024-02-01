@@ -1,11 +1,9 @@
-# asset
+# Service: asset
 
-## Actions
-
-### upsert
+## Method upsert
 **Update/Insert a profile fields.**
 Sets or updates a profile fields.
-#### Called by:
+### Called by:
 - [[access|service_access]].updateAssetMeta()
 - [[balancing|service_balancing]].addSettlement()
 - [[nextcloud|service_nextcloud]].createAssetShare()
@@ -18,9 +16,9 @@ graph TD
 ``` 
 
 
-### get
+## Method get
 **Get full profile of given assetId.**
-#### Called by:
+### Called by:
 - [[access|service_access]].sharedFolder()
 - [[access|service_access]].getAssetMeta()
 - [[balancing|service_balancing]].getUpstream()
@@ -41,9 +39,9 @@ graph TD
 ``` 
 
 
-### query
+## Method query
 **Native MongoDB find.**
-#### Called by:
+### Called by:
 - [[balancing|service_balancing]].peers()
 
 ```mermaid
@@ -52,7 +50,7 @@ graph TD
 ``` 
 
 
-### find
+## Method find
 **Native MongoDB find.**
 ```mermaid
 graph TD

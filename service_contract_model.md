@@ -1,3 +1,1 @@
-# contract_model
-
-## Actions
+# Service: contract_model

@@ -1,9 +1,7 @@
-# meritorder
+# Service: meritorder
 
-## Actions
-
-### get
-#### Calls:
+## Method get
+### Calls:
 - [[meritorder_model|service_meritorder_model]].find()
 
 ```mermaid
@@ -12,11 +10,11 @@ graph TD
 ``` 
 
 
-### set
-#### Called by:
+## Method set
+### Called by:
 - [[contract|service_contract]].add()
 
-#### Calls:
+### Calls:
 - [[meritorder_model|service_meritorder_model]].find()
 - [[meritorder_model|service_meritorder_model]].insert()
 - [[meritorder_model|service_meritorder_model]].update()
@@ -30,11 +28,11 @@ graph TD
 ``` 
 
 
-### probeBalance
-#### Called by:
+## Method probeBalance
+### Called by:
 - [[balancing|service_balancing]].unsealedBalance()
 
-#### Calls:
+### Calls:
 - [[meritorder_model|service_meritorder_model]].find()
 - [[balancing|service_balancing]].isSealed()
 - [[balancing|service_balancing]].isSealed()
@@ -50,11 +48,11 @@ graph TD
 ``` 
 
 
-### process
-#### Called by:
+## Method process
+### Called by:
 - [[balancing|service_balancing]].seal()
 
-#### Calls:
+### Calls:
 - [[meritorder_model|service_meritorder_model]].find()
 - [[contract|service_contract]].process()
 - [[balance_settlements_active_model|service_balance_settlements_active_model]].insert()

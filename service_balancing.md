@@ -1,9 +1,7 @@
-# balancing
+# Service: balancing
 
-## Actions
-
-### assets
-#### Calls:
+## Method assets
+### Calls:
 - [[balance_settlements_active_model|service_balance_settlements_active_model]].list()
 - [[balance_settlements_active_model|service_balance_settlements_active_model]].find()
 
@@ -14,8 +12,8 @@ graph TD
 ``` 
 
 
-### peers
-#### Calls:
+## Method peers
+### Calls:
 - [[asset|service_asset]].query()
 
 ```mermaid
@@ -24,8 +22,8 @@ graph TD
 ``` 
 
 
-### latestBalances
-#### Calls:
+## Method latestBalances
+### Calls:
 - [[balance_settlements_active_model|service_balance_settlements_active_model]].find()
 - [[balancing|service_balancing]].balance()
 
@@ -36,8 +34,8 @@ graph TD
 ``` 
 
 
-### statements
-#### Calls:
+## Method statements
+### Calls:
 - [[balancing|service_balancing]].getUpstream()
 - [[statement_model|service_statement_model]].find()
 - [[balancing_model|service_balancing_model]].find()
@@ -50,12 +48,12 @@ graph TD
 ``` 
 
 
-### getUpstream
-#### Called by:
+## Method getUpstream
+### Called by:
 - [[balancing|service_balancing]].statements()
 - [[balancing|service_balancing]].unsealedBalance()
 
-#### Calls:
+### Calls:
 - [[asset|service_asset]].get()
 
 ```mermaid
@@ -66,11 +64,11 @@ graph TD
 ``` 
 
 
-### addSettlement
-#### Called by:
+## Method addSettlement
+### Called by:
 - [[loadprofile|service_loadprofile]].addSettlement()
 
-#### Calls:
+### Calls:
 - [[asset|service_asset]].get()
 - [[asset|service_asset]].upsert()
 - [[asset|service_asset]].upsert()
@@ -94,17 +92,17 @@ graph TD
 ``` 
 
 
-### decodeSeal
+## Method decodeSeal
 ```mermaid
 graph TD
 ``` 
 
 
-### isSealed
-#### Called by:
+## Method isSealed
+### Called by:
 - [[meritorder|service_meritorder]].probeBalance()
 
-#### Calls:
+### Calls:
 - [[balances_sealed_model|service_balances_sealed_model]].find()
 
 ```mermaid
@@ -114,11 +112,11 @@ graph TD
 ``` 
 
 
-### balance
-#### Called by:
+## Method balance
+### Called by:
 - [[balancing|service_balancing]].latestBalances()
 
-#### Calls:
+### Calls:
 - [[balances_sealed_model|service_balances_sealed_model]].find()
 - [[balancing|service_balancing]].unsealedBalance()
 
@@ -130,8 +128,8 @@ graph TD
 ``` 
 
 
-### sealedBalance
-#### Calls:
+## Method sealedBalance
+### Calls:
 - [[balances_sealed_model|service_balances_sealed_model]].find()
 
 ```mermaid
@@ -140,12 +138,12 @@ graph TD
 ``` 
 
 
-### unsealedBalance
-#### Called by:
+## Method unsealedBalance
+### Called by:
 - [[balancing|service_balancing]].balance()
 - [[balancing|service_balancing]].seal()
 
-#### Calls:
+### Calls:
 - [[balances_sealed_model|service_balances_sealed_model]].find()
 - [[balance_settlements_active_model|service_balance_settlements_active_model]].find()
 - [[balancing|service_balancing]].getUpstream()
@@ -162,11 +160,11 @@ graph TD
 ``` 
 
 
-### seal
-#### Called by:
+## Method seal
+### Called by:
 - [[balancing|service_balancing]].addSettlement()
 
-#### Calls:
+### Calls:
 - [[balances_sealed_model|service_balances_sealed_model]].find()
 - [[balancing|service_balancing]].unsealedBalance()
 - [[balance_settlements_active_model|service_balance_settlements_active_model]].insert()

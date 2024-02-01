@@ -1,9 +1,7 @@
-# metering
+# Service: metering
 
-## Actions
-
-### assets
-#### Calls:
+## Method assets
+### Calls:
 - [[readings_model|service_readings_model]].list()
 - [[readings_model|service_readings_model]].find()
 
@@ -14,13 +12,13 @@ graph TD
 ``` 
 
 
-### lastReading
+## Method lastReading
 **Last processed Reading of a Meter**
 Allows to retrieve last meter reading with virtual meters of tariff segments.
-#### Called by:
+### Called by:
 - [[demometer|service_demometer]].populate24h()
 
-#### Calls:
+### Calls:
 - [[readings_model|service_readings_model]].find()
 
 ```mermaid
@@ -30,14 +28,14 @@ graph TD
 ``` 
 
 
-### updateReading
+## Method updateReading
 **Update a meter reading**
 Stores meter reading update and runs settlement on delta to last reading value. Does auto clearing in case enabled in `runtime.settings.js`.
-#### Called by:
+### Called by:
 - [[debit|service_debit]].closeBilling()
 - [[demometer|service_demometer]].populate24h()
 
-#### Calls:
+### Calls:
 - [[readings_model|service_readings_model]].find()
 - [[tariff|service_tariff]].customLabels()
 - [[access|service_access]].verifySelf()

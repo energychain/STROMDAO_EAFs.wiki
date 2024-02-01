@@ -1,14 +1,12 @@
-# wikihelp
+# Service: wikihelp
 
-## Actions
-
-### assets
+## Method assets
 ```mermaid
 graph TD
 ``` 
 
 
-### get
+## Method get
 ```mermaid
 graph TD
 ``` 

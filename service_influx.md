@@ -1,8 +1,6 @@
-# influx
+# Service: influx
 
-## Actions
-
-### writeMeasurement
+## Method writeMeasurement
 ```mermaid
 graph TD
 ``` 

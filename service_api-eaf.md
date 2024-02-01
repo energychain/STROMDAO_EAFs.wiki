@@ -1,3 +1,1 @@
-# api-eaf
-
-## Actions
+# Service: api-eaf

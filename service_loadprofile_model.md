@@ -1,9 +1,7 @@
-# loadprofile_model
+# Service: loadprofile_model
 
-## Actions
-
-### assets
-#### Calls:
+## Method assets
+### Calls:
 - [[clearings_model|service_clearings_model]].find()
 
 ```mermaid

@@ -1,9 +1,7 @@
-# balances_sealed_model
+# Service: balances_sealed_model
 
-## Actions
-
-### assets
-#### Calls:
+## Method assets
+### Calls:
 - [[readings_model|service_readings_model]].find()
 
 ```mermaid

@@ -1,9 +1,7 @@
-# tariff_model
+# Service: tariff_model
 
-## Actions
-
-### assets
-#### Calls:
+## Method assets
+### Calls:
 - [[readings_model|service_readings_model]].find()
 
 ```mermaid

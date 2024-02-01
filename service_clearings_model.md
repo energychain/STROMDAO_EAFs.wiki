@@ -1,9 +1,7 @@
-# clearings_model
+# Service: clearings_model
 
-## Actions
-
-### assets
-#### Calls:
+## Method assets
+### Calls:
 - [[clearings_model|service_clearings_model]].find()
 
 ```mermaid

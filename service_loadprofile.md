@@ -1,9 +1,7 @@
-# loadprofile
+# Service: loadprofile
 
-## Actions
-
-### assets
-#### Calls:
+## Method assets
+### Calls:
 - [[loadprofile_model|service_loadprofile_model]].find()
 
 ```mermaid
@@ -12,11 +10,11 @@ graph TD
 ``` 
 
 
-### addSettlement
-#### Called by:
+## Method addSettlement
+### Called by:
 - [[settlement|service_settlement]].retrieve()
 
-#### Calls:
+### Calls:
 - [[loadprofile_model|service_loadprofile_model]].find()
 - [[loadprofile_model|service_loadprofile_model]].update()
 - [[loadprofile_model|service_loadprofile_model]].insert()
@@ -32,13 +30,13 @@ graph TD
 ``` 
 
 
-### load
+## Method load
 **Statistical Load Profile of all or specific meter for a timeframe.**
 Returns array of epochs with its consumption and total consumption in timeframe of given meterId or all if no meterId is given.
-#### Called by:
+### Called by:
 - [[prediction|service_prediction]].x_epochs()
 
-#### Calls:
+### Calls:
 - [[loadprofile_model|service_loadprofile_model]].find()
 
 ```mermaid

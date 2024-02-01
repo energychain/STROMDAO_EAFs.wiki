@@ -1,12 +1,10 @@
-# audit
+# Service: audit
 
-## Actions
-
-### requestApproval
-#### Called by:
+## Method requestApproval
+### Called by:
 - [[balancing|service_balancing]].seal()
 
-#### Calls:
+### Calls:
 - [[auditrule_model|service_auditrule_model]].find()
 - [[access|service_access]].randomString()
 - [[audit_model|service_audit_model]].insert()

@@ -1,12 +1,10 @@
-# nextcloud
+# Service: nextcloud
 
-## Actions
-
-### createAssetShare
-#### Called by:
+## Method createAssetShare
+### Called by:
 - [[access|service_access]].sharedFolder()
 
-#### Calls:
+### Calls:
 - [[asset|service_asset]].get()
 - [[access|service_access]].randomString()
 - [[asset|service_asset]].upsert()

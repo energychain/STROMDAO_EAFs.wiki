@@ -1,3 +1,1 @@
-# api-metering
-
-## Actions
+# Service: api-metering

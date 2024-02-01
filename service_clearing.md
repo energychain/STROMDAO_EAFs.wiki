@@ -1,9 +1,7 @@
-# clearing
+# Service: clearing
 
-## Actions
-
-### assets
-#### Calls:
+## Method assets
+### Calls:
 - [[clearings_model|service_clearings_model]].find()
 
 ```mermaid
@@ -12,12 +10,12 @@ graph TD
 ``` 
 
 
-### retrieve
-#### Called by:
+## Method retrieve
+### Called by:
 - [[clearing|service_clearing]].retrieve()
 - [[statistics|service_statistics]].overview()
 
-#### Calls:
+### Calls:
 - [[clearings_model|service_clearings_model]].find()
 - [[tariff|service_tariff]].customLabels()
 - [[asset|service_asset]].get()
@@ -34,12 +32,12 @@ graph TD
 ``` 
 
 
-### commit
-#### Called by:
+## Method commit
+### Called by:
 - [[debit|service_debit]].closeBilling()
 - [[metering|service_metering]].updateReading()
 
-#### Calls:
+### Calls:
 - [[clearings_model|service_clearings_model]].find()
 - [[access|service_access]].createClearingJWT()
 - [[clearings_model|service_clearings_model]].insert()

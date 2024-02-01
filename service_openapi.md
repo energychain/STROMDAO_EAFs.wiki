@@ -1,3 +1,1 @@
-# openapi
-
-## Actions
+# Service: openapi

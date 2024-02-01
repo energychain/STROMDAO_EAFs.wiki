@@ -1,3 +1,1 @@
-# meritorder_model
-
-## Actions
+# Service: meritorder_model

@@ -1,3 +1,1 @@
-# clientactivation
-
-## Actions
+# Service: clientactivation

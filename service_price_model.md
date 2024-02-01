@@ -1,3 +1,1 @@
-# price_model
-
-## Actions
+# Service: price_model
