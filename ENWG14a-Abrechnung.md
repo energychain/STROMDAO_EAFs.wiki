@@ -9,7 +9,7 @@ Das Energy Application Framework (EAF) ermöglicht es, den Prozess der Qualifika
 - Ein Abrechnungskennzeichen, das die Berechtigung für das reduzierte Netzentgelt kennzeichnet
 - Den Gültigkeitszeitraum der Vereinbarung
 
-Diese Metainformationen werden durch den Microservice `enwg14a` zusammen mit den Daten des Bilanzierungspunktes unter der Kategorie "enwg14a" im Asset-Management-Microservice `asset` gespeichert. Damit liegt eine dokumentierte Basis vor, auf der die vereinbarte Reduzierung des Netzentgeltes realisiert und nachvollziehbar abgerechnet werden kann.
+Diese Metainformationen werden durch den Microservice `enwg14a` zusammen mit den Daten des Bilanzierungspunktes unter der Kategorie "enwg14a" im Asset-Management-Microservice [`asset`](service_asset.md) gespeichert. Damit liegt eine dokumentierte Basis vor, auf der die vereinbarte Reduzierung des Netzentgeltes realisiert und nachvollziehbar abgerechnet werden kann.
 
 Lieferanten haben ebenfalls die Möglichkeit, aktiv auf diese Informationen zuzugreifen. Über die `list`-Methode des `enwg14a`-Microservices können Lieferanten, durch Eingabe ihrer Lieferantenkennung, eine Auflistung aller Letztverbraucher abrufen, die eine gültige Präqualifikation besitzen und daher nach §14a EnWG mit reduzierten Netzentgelten abzurechnen sind.
 
